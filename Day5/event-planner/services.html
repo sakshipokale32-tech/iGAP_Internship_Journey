@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind CSS v4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Navigation JavaScript -->
+    <script src="js/menu.js" defer></script>
+
+    <title>Utsav Events | Our Services</title>
+</head>
+
+<body class="bg-[#faf8fc] text-gray-800">
+
+    <!-- NAVIGATION -->
+    <header class="bg-[#43205f] text-white shadow-lg">
+
+        <nav class="max-w-7xl mx-auto px-5 py-5
+                    flex justify-between items-center">
+
+            <a href="index.html"
+               class="text-2xl font-bold tracking-wide">
+                Utsav Events
+            </a>
+
+            <button id="menuToggle"
+                    class="text-3xl md:hidden"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <div id="navLinks"
+                 class="hidden absolute top-16 left-0 w-full
+                        bg-[#43205f] p-6 flex-col gap-5
+                        md:flex md:flex-row md:items-center
+                        md:static md:w-auto md:bg-transparent
+                        md:p-0 md:gap-8 z-50">
+
+                <a href="index.html"
+                   class="hover:text-orange-200 transition">
+                    Home
+                </a>
+
+                <a href="services.html"
+                   class="text-orange-200 font-bold">
+                    Services
+                </a>
+
+                <a href="past-events.html"
+                   class="hover:text-orange-200 transition">
+                    Past Events
+                </a>
+
+                <a href="quote.html"
+                   class="hover:text-orange-200 transition">
+                    Get a Quote
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="bg-gradient-to-r from-[#43205f]
+                    via-[#694184] to-[#9366a6]
+                    text-white text-center px-5 py-20 md:py-24">
+
+        <p class="text-orange-200 uppercase
+                  tracking-[4px] text-sm font-bold mb-5">
+            What We Offer
+        </p>
+
+        <h1 class="text-4xl md:text-6xl font-bold mb-6">
+            Our Services
+        </h1>
+
+        <p class="max-w-2xl mx-auto text-purple-100
+                  text-base md:text-lg leading-8">
+            From beautiful weddings to exciting birthday parties,
+            we bring your celebrations to life with creativity,
+            passion and perfect planning.
+        </p>
+
+        <a href="#services"
+           class="inline-block mt-8 bg-white text-[#43205f]
+                  font-bold px-8 py-3 rounded-full
+                  hover:bg-orange-100 transition duration-300">
+            Explore Our Services ↓
+        </a>
+
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <main id="services"
+          class="max-w-7xl mx-auto px-5 py-20">
+
+        <!-- Heading -->
+        <div class="text-center mb-14">
+
+            <p class="text-[#a45b45] uppercase
+                      tracking-[3px] font-bold text-sm mb-3">
+                Making Every Moment Special
+            </p>
+
+            <h2 class="text-3xl md:text-4xl
+                       text-[#43205f] font-bold">
+                Events We Organize
+            </h2>
+
+            <p class="text-gray-600 mt-4 max-w-2xl
+                      mx-auto leading-7">
+                Discover our event planning services
+                and find the perfect celebration for your
+                special occasion.
+            </p>
+
+        </div>
+
+
+        <!-- SERVICE GRID -->
+        <div class="grid grid-cols-1 sm:grid-cols-2
+                    lg:grid-cols-3 gap-8">
+
+
+            <!-- WEDDING -->
+            <article class="bg-white rounded-2xl overflow-hidden
+                            shadow-md hover:shadow-2xl
+                            hover:-translate-y-2
+                            transition duration-300">
+
+                <div class="h-60 bg-purple-50 overflow-hidden">
+
+                    <img src="images/wedding.jpg"
+                         alt="Wedding decoration"
+                         loading="lazy"
+                         class="w-full h-full object-cover
+                                hover:scale-105
+                                transition duration-500">
+
+                </div>
+
+                <div class="p-6">
+
+                    <span class="text-xs font-bold
+                                 uppercase tracking-widest
+                                 text-[#a45b45]">
+                        Special Celebrations
+                    </span>
+
+                    <h3 class="text-2xl font-bold
+                               text-[#43205f] mt-3">
+                        Wedding Planning
+                    </h3>
+
+                    <p class="text-gray-600 mt-3 leading-7">
+                        Beautiful wedding planning and
+                        decoration to make your special
+                        day unforgettable.
+                    </p>
+
+                    <a href="#wedding-details"
+                       class="inline-block mt-6
+                              text-[#70438b] font-bold
+                              hover:text-[#a45b45]
+                              transition">
+                        Explore Service →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- BIRTHDAY -->
+            <article class="bg-white rounded-2xl overflow-hidden
+                            shadow-md hover:shadow-2xl
+                            hover:-translate-y-2
+                            transition duration-300">
+
+                <div class="h-60 bg-purple-50 overflow-hidden">
+
+                    <img src="images/birthday.jpg"
+                         alt="Birthday celebration"
+                         loading="lazy"
+                         class="w-full h-full object-cover
+                                hover:scale-105
+                                transition duration-500">
+
+                </div>
+
+                <div class="p-6">
+
+                    <span class="text-xs font-bold
+                                 uppercase tracking-widest
+                                 text-[#a45b45]">
+                        Fun & Happiness
+                    </span>
+
+                    <h3 class="text-2xl font-bold
+                               text-[#43205f] mt-3">
+                        Birthday Parties
+                    </h3>
+
+                    <p class="text-gray-600 mt-3 leading-7">
+                        Creative themes, beautiful decorations
+                        and exciting birthday celebrations
+                        for all ages.
+                    </p>
+
+                    <a href="#birthday-details"
+                       class="inline-block mt-6
+                              text-[#70438b] font-bold
+                              hover:text-[#a45b45]
+                              transition">
+                        Explore Service →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- CORPORATE -->
+            <article class="bg-white rounded-2xl overflow-hidden
+                            shadow-md hover:shadow-2xl
+                            hover:-translate-y-2
+                            transition duration-300">
+
+                <div class="h-60 bg-purple-50 overflow-hidden">
+
+                    <img src="images/corporate.jpg"
+                         alt="Corporate event"
+                         loading="lazy"
+                         class="w-full h-full object-cover
+                                hover:scale-105
+                                transition duration-500">
+
+                </div>
+
+                <div class="p-6">
+
+                    <span class="text-xs font-bold
+                                 uppercase tracking-widest
+                                 text-[#a45b45]">
+                        Professional Events
+                    </span>
+
+                    <h3 class="text-2xl font-bold
+                               text-[#43205f] mt-3">
+                        Corporate Events
+                    </h3>
+
+                    <p class="text-gray-600 mt-3 leading-7">
+                        Professional arrangements for business
+                        meetings, conferences and corporate
+                        celebrations.
+                    </p>
+
+                    <a href="#corporate-details"
+                       class="inline-block mt-6
+                              text-[#70438b] font-bold
+                              hover:text-[#a45b45]
+                              transition">
+                        Explore Service →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ENGAGEMENT -->
+            <article class="bg-white rounded-2xl overflow-hidden
+                            shadow-md hover:shadow-2xl
+                            hover:-translate-y-2
+                            transition duration-300">
+
+                <div class="h-60 bg-purple-50 overflow-hidden">
+
+                    <img src="images/engagement.jpg"
+                         alt="Engagement ceremony"
+                         loading="lazy"
+                         class="w-full h-full object-cover
+                                hover:scale-105
+                                transition duration-500">
+
+                </div>
+
+                <div class="p-6">
+
+                    <span class="text-xs font-bold
+                                 uppercase tracking-widest
+                                 text-[#a45b45]">
+                        Love & Togetherness
+                    </span>
+
+                    <h3 class="text-2xl font-bold
+                               text-[#43205f] mt-3">
+                        Engagement Ceremonies
+                    </h3>
+
+                    <p class="text-gray-600 mt-3 leading-7">
+                        Elegant decorations, floral arrangements
+                        and beautiful planning for your
+                        special engagement.
+                    </p>
+
+                    <a href="#engagement-details"
+                       class="inline-block mt-6
+                              text-[#70438b] font-bold
+                              hover:text-[#a45b45]
+                              transition">
+                        Explore Service →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </main>
+
+
+    <!-- DETAILED SERVICES -->
+    <section class="bg-[#f3edf8] py-20 px-5">
+
+        <div class="max-w-5xl mx-auto">
+
+            <div class="text-center mb-12">
+
+                <p class="text-[#a45b45] uppercase
+                          tracking-[3px] font-bold text-sm mb-3">
+                    Know More About Us
+                </p>
+
+                <h2 class="text-3xl md:text-4xl
+                           font-bold text-[#43205f]">
+                    Explore Our Services
+                </h2>
+
+                <p class="text-gray-600 mt-4">
+                    Everything you need to make your
+                    special occasion memorable.
+                </p>
+
+            </div>
+
+
+            <!-- WEDDING DETAILS -->
+            <div id="wedding-details"
+                 class="bg-white rounded-2xl p-7 md:p-10
+                        shadow-md mb-7 scroll-mt-8">
+
+                <h3 class="text-2xl font-bold text-[#43205f] mb-4">
+                    💍 Wedding Planning
+                </h3>
+
+                <p class="text-gray-600 leading-8">
+                    Your wedding is one of the most important
+                    days of your life. We help you organize
+                    a beautiful celebration with attention
+                    to every detail.
+                </p>
+
+                <ul class="grid sm:grid-cols-2 gap-3 mt-6
+                           text-gray-700">
+
+                    <li>✓ Wedding venue decoration</li>
+                    <li>✓ Stage and floral decoration</li>
+                    <li>✓ Lighting arrangements</li>
+                    <li>✓ Guest management</li>
+                    <li>✓ Event coordination</li>
+                    <li>✓ Theme-based decoration</li>
+
+                </ul>
+
+                <a href="quote.html"
+                   class="inline-block mt-7 bg-[#5b2a86]
+                          text-white px-7 py-3 rounded-lg
+                          hover:bg-[#43205f] transition">
+                    Plan Your Wedding →
+                </a>
+
+            </div>
+
+
+            <!-- BIRTHDAY DETAILS -->
+            <div id="birthday-details"
+                 class="bg-white rounded-2xl p-7 md:p-10
+                        shadow-md mb-7 scroll-mt-8">
+
+                <h3 class="text-2xl font-bold text-[#43205f] mb-4">
+                    🎂 Birthday Parties
+                </h3>
+
+                <p class="text-gray-600 leading-8">
+                    Celebrate another beautiful year with
+                    creative birthday themes and exciting
+                    decorations. We help create wonderful
+                    memories for children and adults.
+                </p>
+
+                <ul class="grid sm:grid-cols-2 gap-3 mt-6
+                           text-gray-700">
+
+                    <li>✓ Theme-based decorations</li>
+                    <li>✓ Balloon decorations</li>
+                    <li>✓ Birthday stage setup</li>
+                    <li>✓ Cake table decoration</li>
+                    <li>✓ Lighting arrangements</li>
+                    <li>✓ Party coordination</li>
+
+                </ul>
+
+                <a href="quote.html"
+                   class="inline-block mt-7 bg-[#5b2a86]
+                          text-white px-7 py-3 rounded-lg
+                          hover:bg-[#43205f] transition">
+                    Plan Your Birthday →
+                </a>
+
+            </div>
+
+
+            <!-- CORPORATE DETAILS -->
+            <div id="corporate-details"
+                 class="bg-white rounded-2xl p-7 md:p-10
+                        shadow-md mb-7 scroll-mt-8">
+
+                <h3 class="text-2xl font-bold text-[#43205f] mb-4">
+                    🏢 Corporate Events
+                </h3>
+
+                <p class="text-gray-600 leading-8">
+                    We organize professional corporate events
+                    with proper planning and arrangements
+                    to create a smooth and successful experience.
+                </p>
+
+                <ul class="grid sm:grid-cols-2 gap-3 mt-6
+                           text-gray-700">
+
+                    <li>✓ Business conferences</li>
+                    <li>✓ Corporate meetings</li>
+                    <li>✓ Product launches</li>
+                    <li>✓ Office celebrations</li>
+                    <li>✓ Stage and sound setup</li>
+                    <li>✓ Guest arrangements</li>
+
+                </ul>
+
+                <a href="quote.html"
+                   class="inline-block mt-7 bg-[#5b2a86]
+                          text-white px-7 py-3 rounded-lg
+                          hover:bg-[#43205f] transition">
+                    Plan Corporate Event →
+                </a>
+
+            </div>
+
+
+            <!-- ENGAGEMENT DETAILS -->
+            <div id="engagement-details"
+                 class="bg-white rounded-2xl p-7 md:p-10
+                        shadow-md scroll-mt-8">
+
+                <h3 class="text-2xl font-bold text-[#43205f] mb-4">
+                    ❤️ Engagement Ceremonies
+                </h3>
+
+                <p class="text-gray-600 leading-8">
+                    Make your engagement ceremony special
+                    with beautiful decorations and elegant
+                    arrangements for a memorable celebration.
+                </p>
+
+                <ul class="grid sm:grid-cols-2 gap-3 mt-6
+                           text-gray-700">
+
+                    <li>✓ Engagement stage decoration</li>
+                    <li>✓ Floral arrangements</li>
+                    <li>✓ Ring ceremony setup</li>
+                    <li>✓ Welcome decoration</li>
+                    <li>✓ Lighting arrangements</li>
+                    <li>✓ Event coordination</li>
+
+                </ul>
+
+                <a href="quote.html"
+                   class="inline-block mt-7 bg-[#5b2a86]
+                          text-white px-7 py-3 rounded-lg
+                          hover:bg-[#43205f] transition">
+                    Plan Your Engagement →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+    <section class="bg-gradient-to-r from-[#43205f]
+                    to-[#70438b] text-white text-center
+                    px-5 py-20">
+
+        <h2 class="text-3xl md:text-4xl font-bold mb-5">
+            Ready to Celebrate?
+        </h2>
+
+        <p class="text-purple-100 max-w-xl mx-auto
+                  leading-8 mb-8">
+            Let us turn your ideas into beautiful memories.
+            Contact us and start planning your next event.
+        </p>
+
+        <a href="quote.html"
+           class="inline-block bg-white text-[#43205f]
+                  font-bold px-9 py-4 rounded-full
+                  hover:bg-orange-100 transition">
+            Get Started →
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-[#242126] text-white text-center
+                   py-9 px-5">
+
+        <h2 class="text-2xl font-bold">
+            Utsav Events
+        </h2>
+
+        <p class="mt-4 text-gray-300 leading-7">
+            Address: Pune, Maharashtra |
+            Phone: +91 98765 43210 |
+            Timings: 10 AM - 7 PM
+        </p>
+
+        <p class="mt-3 text-sm text-gray-400">
+            © <span class="current-year"></span>
+            Utsav Events. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

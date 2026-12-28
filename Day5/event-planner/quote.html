@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/quote.js" defer></script>
+
+    <title>Utsav Events | Get a Quote</title>
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- Navigation -->
+    <header class="bg-[#5b2a86] text-white">
+
+        <nav class="max-w-6xl mx-auto px-5 py-4 flex justify-between items-center">
+
+            <a href="index.html" class="text-2xl font-bold">
+                Utsav Events
+            </a>
+
+            <button id="menuToggle" class="text-2xl md:hidden">
+                ☰
+            </button>
+
+            <div id="navLinks"
+                 class="hidden absolute top-16 left-0 w-full bg-[#5b2a86] p-5 flex-col gap-4 md:flex md:flex-row md:static md:w-auto md:bg-transparent md:p-0">
+
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="past-events.html">Past events</a>
+                <a href="quote.html">Get a quote</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- Page Heading -->
+    <section class="bg-[#f5eefb] text-center py-12 px-5">
+
+        <h1 class="text-4xl font-bold text-[#43205f]">
+            Get a Quote
+        </h1>
+
+        <p class="mt-3 text-gray-600">
+            Tell us about your upcoming event.
+        </p>
+
+    </section>
+
+    <!-- Quote Form Section -->
+    <main class="max-w-6xl mx-auto px-5 py-12">
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+
+            <!-- Left Side Image -->
+            <div>
+
+                <img
+                    id="eventPhoto"
+                    src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80"
+                    alt="Wedding inspiration"
+                    class="w-full h-72 object-cover rounded-xl shadow-md">
+
+                <p id="photoCaption" class="text-sm text-gray-500 mt-2">
+                    Wedding inspiration
+                </p>
+
+                <h2 class="text-2xl font-bold text-[#43205f] mt-8">
+                    Celebrations made easy
+                </h2>
+
+                <p class="mt-3 text-gray-600">
+                    Share your event details with us.
+                    We will help you plan your celebration.
+                </p>
+
+            </div>
+
+            <!-- Right Side Form -->
+            <div class="border rounded-xl shadow-lg p-6 sm:p-8">
+
+                <!-- Progress Bar -->
+                <div class="flex justify-between font-semibold text-[#43205f] text-sm">
+
+                    <span id="stepLabel">
+                        Step 1 of 3 - Event
+                    </span>
+
+                    <span id="progressPercent">33%</span>
+
+                </div>
+
+                <div class="w-full bg-purple-100 h-2 rounded-full mt-3">
+
+                    <div id="progressFill"
+                         class="bg-[#eba526] h-2 rounded-full"
+                         style="width:33%">
+                    </div>
+
+                </div>
+
+                <form id="quoteForm" novalidate>
+
+                    <!-- STEP 1 -->
+                    <section class="form-step mt-7" data-step="1">
+
+                        <h2 class="text-xl font-bold text-[#43205f] mb-5">
+                            Step 1: Event Information
+                        </h2>
+
+                        <label for="eventType" class="block font-semibold mb-2">
+                            Event Type
+                        </label>
+
+                        <select
+                            id="eventType"
+                            name="eventType"
+                            required
+                            class="w-full border rounded-lg p-3">
+
+                            <option value="">Select event type</option>
+                            <option value="Wedding">Wedding</option>
+                            <option value="Birthday">Birthday</option>
+                            <option value="Office event">Office event</option>
+                            <option value="Engagement">Engagement</option>
+                            <option value="Other">Other</option>
+
+                        </select>
+
+                        <label for="otherEvent" class="block font-semibold mt-4 mb-2">
+                            Other Event Name (Optional)
+                        </label>
+
+                        <input
+                            type="text"
+                            id="otherEvent"
+                            name="otherEvent"
+                            placeholder="Enter event name"
+                            class="w-full border rounded-lg p-3">
+
+                        <p id="eventError" class="text-red-600 text-sm mt-2"></p>
+
+                    </section>
+
+                    <!-- STEP 2 -->
+                    <section class="form-step hidden mt-7" data-step="2">
+
+                        <h2 class="text-xl font-bold text-[#43205f] mb-5">
+                            Step 2: Event Details
+                        </h2>
+
+                        <label for="city" class="block font-semibold mb-2">
+                            City
+                        </label>
+
+                        <input
+                            type="text"
+                            id="city"
+                            name="city"
+                            placeholder="Enter city"
+                            required
+                            class="w-full border rounded-lg p-3">
+
+                        <label for="eventDate" class="block font-semibold mt-4 mb-2">
+                            Event Date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="eventDate"
+                            name="eventDate"
+                            required
+                            class="w-full border rounded-lg p-3">
+
+                        <label for="guests" class="block font-semibold mt-4 mb-2">
+                            Number of Guests
+                        </label>
+
+                        <input
+                            type="number"
+                            id="guests"
+                            name="guests"
+                            min="10"
+                            step="1"
+                            placeholder="Minimum 10 guests"
+                            required
+                            class="w-full border rounded-lg p-3">
+
+                        <p id="detailsError" class="text-red-600 text-sm mt-2"></p>
+
+                    </section>
+
+                    <!-- STEP 3 -->
+                    <section class="form-step hidden mt-7" data-step="3">
+
+                        <h2 class="text-xl font-bold text-[#43205f] mb-5">
+                            Step 3: Contact Details
+                        </h2>
+
+                        <label for="fullName" class="block font-semibold mb-2">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your name"
+                            required
+                            class="w-full border rounded-lg p-3">
+
+                        <label for="phone" class="block font-semibold mt-4 mb-2">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="10-digit phone number"
+                            required
+                            class="w-full border rounded-lg p-3">
+
+                        <label for="message" class="block font-semibold mt-4 mb-2">
+                            Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="3"
+                            placeholder="Enter your message"
+                            class="w-full border rounded-lg p-3"></textarea>
+
+                        <p id="contactError" class="text-red-600 text-sm mt-2"></p>
+
+                    </section>
+
+                    <!-- FINAL SUMMARY -->
+                    <section class="form-step hidden mt-7" data-step="4">
+
+                        <h2 class="text-xl font-bold text-[#43205f] mb-3">
+                            Enquiry Summary
+                        </h2>
+
+                        <p class="text-gray-500 text-sm mb-5">
+                            Check your answers before submitting.
+                        </p>
+
+                        <dl id="summaryList"
+                            class="grid grid-cols-[110px_1fr] gap-3 text-sm">
+                        </dl>
+
+                        <button
+                            type="button"
+                            id="editButton"
+                            class="text-[#5b2a86] font-bold underline mt-6">
+
+                            Edit Answers
+
+                        </button>
+
+                        <p id="successMessage"
+                           class="text-green-700 font-semibold mt-3"
+                           aria-live="polite">
+                        </p>
+
+                    </section>
+
+                    <!-- BUTTONS -->
+                    <div class="flex justify-between gap-3 mt-7">
+
+                        <button
+                            type="button"
+                            id="backButton"
+                            disabled
+                            class="bg-gray-200 px-5 py-3 rounded-lg font-semibold disabled:opacity-40">
+
+                            Back
+
+                        </button>
+
+                        <button
+                            type="button"
+                            id="nextButton"
+                            class="bg-[#5b2a86] text-white px-6 py-3 rounded-lg font-semibold">
+
+                            Next
+
+                        </button>
+
+                        <button
+                            type="submit"
+                            id="submitButton"
+                            hidden
+                            class="bg-[#5b2a86] text-white px-6 py-3 rounded-lg font-semibold">
+
+                            Submit Enquiry
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+                <p class="text-xs text-gray-500 mt-6">
+                    Demo form. Enquiries are not sent to a server.
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#242126] text-white text-center py-8 px-5">
+
+        <h2 class="text-2xl font-bold">
+            Utsav Events
+        </h2>
+
+        <p class="mt-3 text-gray-300">
+            Address: Pune, Maharashtra |
+            Phone: +91 98765 43210 |
+            Timings: 10 AM - 7 PM
+        </p>
+
+        <p class="mt-2 text-sm text-gray-400">
+            © <span class="current-year"></span>
+            Utsav Events. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>

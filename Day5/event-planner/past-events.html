@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Utsav Events | Past Events</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Existing Website CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Navigation JavaScript -->
+    <script src="js/menu.js" defer></script>
+</head>
+
+<body class="bg-[#faf8fc]">
+
+    <!-- NAVBAR -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                Utsav Events
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="past-events.html" class="active">Past events</a>
+                <a href="quote.html">Get a quote</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="bg-gradient-to-r from-[#43205f] via-[#60377c]
+                    to-[#895b9d] text-white text-center
+                    px-5 py-20 md:py-24">
+
+        <p class="text-orange-200 text-sm font-semibold
+                  tracking-[4px] uppercase mb-4">
+            Our Memorable Journey
+        </p>
+
+        <h1 class="text-4xl md:text-6xl font-bold mb-6">
+            Moments We've Created
+        </h1>
+
+        <p class="max-w-2xl mx-auto text-purple-100
+                  text-base md:text-lg leading-8">
+            Every celebration has a beautiful story.
+            Explore the special moments, unforgettable memories
+            and wonderful experiences created by Utsav Events.
+        </p>
+
+        <div class="mt-8">
+            <a href="#gallery"
+               class="inline-block bg-white text-[#43205f]
+                      font-semibold px-8 py-3 rounded-full
+                      hover:bg-orange-100 transition duration-300">
+                Explore Our Events
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY SECTION -->
+    <main id="gallery" class="max-w-7xl mx-auto px-5 py-20">
+
+        <!-- SECTION HEADING -->
+        <div class="text-center mb-14">
+
+            <p class="text-[#a45b45] uppercase tracking-[3px]
+                      text-sm font-bold mb-3">
+                Memories That Last Forever
+            </p>
+
+            <h2 class="text-[#43205f] text-3xl md:text-4xl
+                       font-bold mb-5">
+                Beautiful Memories
+            </h2>
+
+            <p class="text-gray-600 max-w-2xl mx-auto
+                      leading-8 text-base">
+                From intimate celebrations to grand occasions,
+                every event reflects our passion for creating
+                extraordinary experiences.
+            </p>
+
+        </div>
+
+
+        <!-- EVENT CARDS -->
+        <div class="grid grid-cols-1 md:grid-cols-2
+                    lg:grid-cols-3 gap-8">
+
+
+            <!-- WEDDING -->
+            <article class="bg-white rounded-2xl overflow-hidden
+                            shadow-md hover:shadow-xl
+                            transition duration-300
+                            hover:-translate-y-2">
+
+                <div class="h-64 bg-[#f3eff5] flex items-center
+                            justify-center p-3">
+
+                    <img src="images/wedding.jpg"
+                         alt="Wedding celebration"
+                         loading="lazy"
+                         class="w-full h-full object-contain">
+                </div>
+
+                <div class="p-7">
+
+                    <span class="inline-block bg-purple-50
+                                 text-[#895b9d] text-xs
+                                 font-bold uppercase tracking-wider
+                                 px-3 py-1.5 rounded-full">
+                        Wedding
+                    </span>
+
+                    <h3 class="text-[#43205f] text-2xl
+                               font-bold mt-4 mb-2">
+                        A Dream Wedding
+                    </h3>
+
+                    <p class="text-gray-400 text-sm mb-4">
+                        Wedding Celebration | Pune
+                    </p>
+
+                    <p class="text-gray-600 text-[15px] leading-7">
+                        A beautiful beginning of a new journey!
+                        We created a magical wedding atmosphere
+                        with elegant decorations, beautiful lighting
+                        and joyful moments shared with family and friends.
+                    </p>
+
+                </div>
+            </article>
+
+
+            <!-- BIRTHDAY -->
+            <article class="bg-white rounded-2xl overflow-hidden
+                            shadow-md hover:shadow-xl
+                            transition duration-300
+                            hover:-translate-y-2">
+
+                <div class="h-64 bg-[#f3eff5] flex items-center
+                            justify-center p-3">
+
+                    <img src="images/birthday.jpg"
+                         alt="Birthday celebration"
+                         loading="lazy"
+                         class="w-full h-full object-contain">
+                </div>
+
+                <div class="p-7">
+
+                    <span class="inline-block bg-orange-50
+                                 text-[#a45b45] text-xs
+                                 font-bold uppercase tracking-wider
+                                 px-3 py-1.5 rounded-full">
+                        Birthday
+                    </span>
+
+                    <h3 class="text-[#43205f] text-2xl
+                               font-bold mt-4 mb-2">
+                        A Magical Birthday
+                    </h3>
+
+                    <p class="text-gray-400 text-sm mb-4">
+                        Birthday Party | Kolhapur
+                    </p>
+
+                    <p class="text-gray-600 text-[15px] leading-7">
+                        Balloons, beautiful decorations and a
+                        delicious cake made this birthday special.
+                        Smiling faces and exciting surprises
+                        turned the day into a wonderful memory.
+                    </p>
+
+                </div>
+            </article>
+
+
+            <!-- CORPORATE -->
+            <article class="bg-white rounded-2xl overflow-hidden
+                            shadow-md hover:shadow-xl
+                            transition duration-300
+                            hover:-translate-y-2">
+
+                <div class="h-64 bg-[#f3eff5] flex items-center
+                            justify-center p-3">
+
+                    <img src="images/corporate.jpg"
+                         alt="Corporate event"
+                         loading="lazy"
+                         class="w-full h-full object-contain">
+                </div>
+
+                <div class="p-7">
+
+                    <span class="inline-block bg-purple-50
+                                 text-[#895b9d] text-xs
+                                 font-bold uppercase tracking-wider
+                                 px-3 py-1.5 rounded-full">
+                        Corporate
+                    </span>
+
+                    <h3 class="text-[#43205f] text-2xl
+                               font-bold mt-4 mb-2">
+                        Corporate Excellence
+                    </h3>
+
+                    <p class="text-gray-400 text-sm mb-4">
+                        Corporate Event | Mumbai
+                    </p>
+
+                    <p class="text-gray-600 text-[15px] leading-7">
+                        A successful corporate gathering filled
+                        with inspiring discussions and networking.
+                        Our team managed every arrangement to create
+                        a smooth and professional experience.
+                    </p>
+
+                </div>
+            </article>
+
+
+            <!-- ENGAGEMENT -->
+            <article class="bg-white rounded-2xl overflow-hidden
+                            shadow-md hover:shadow-xl
+                            transition duration-300
+                            hover:-translate-y-2">
+
+                <div class="h-64 bg-[#f3eff5] flex items-center
+                            justify-center p-3">
+
+                    <img src="images/engagement.jpg"
+                         alt="Engagement celebration"
+                         loading="lazy"
+                         class="w-full h-full object-contain">
+                </div>
+
+                <div class="p-7">
+
+                    <span class="inline-block bg-pink-50
+                                 text-pink-700 text-xs
+                                 font-bold uppercase tracking-wider
+                                 px-3 py-1.5 rounded-full">
+                        Engagement
+                    </span>
+
+                    <h3 class="text-[#43205f] text-2xl
+                               font-bold mt-4 mb-2">
+                        The Perfect Engagement
+                    </h3>
+
+                    <p class="text-gray-400 text-sm mb-4">
+                        Engagement Ceremony | Pune
+                    </p>
+
+                    <p class="text-gray-600 text-[15px] leading-7">
+                        Two hearts, one beautiful promise!
+                        With charming decorations, floral arrangements
+                        and a warm atmosphere, we created
+                        a celebration full of love and happiness.
+                    </p>
+
+                </div>
+            </article>
+
+
+            <!-- GRAND CELEBRATION -->
+            <article class="bg-white rounded-2xl overflow-hidden
+                            shadow-md hover:shadow-xl
+                            transition duration-300
+                            hover:-translate-y-2">
+
+                <div class="h-64 bg-[#f3eff5] flex items-center
+                            justify-center p-3">
+
+                    <img src="images/celebration.jpg"
+                         alt="Grand celebration"
+                         loading="lazy"
+                         class="w-full h-full object-contain">
+                </div>
+
+                <div class="p-7">
+
+                    <span class="inline-block bg-orange-50
+                                 text-[#a45b45] text-xs
+                                 font-bold uppercase tracking-wider
+                                 px-3 py-1.5 rounded-full">
+                        Celebration
+                    </span>
+
+                    <h3 class="text-[#43205f] text-2xl
+                               font-bold mt-4 mb-2">
+                        A Grand Celebration
+                    </h3>
+
+                    <p class="text-gray-400 text-sm mb-4">
+                        Family Celebration | Kolhapur
+                    </p>
+
+                    <p class="text-gray-600 text-[15px] leading-7">
+                        A wonderful gathering of family and friends!
+                        Beautiful venue arrangements, delicious food
+                        and cheerful moments made this celebration
+                        truly unforgettable.
+                    </p>
+
+                </div>
+            </article>
+
+
+            <!-- EVENING EVENT -->
+            <article class="bg-white rounded-2xl overflow-hidden
+                            shadow-md hover:shadow-xl
+                            transition duration-300
+                            hover:-translate-y-2">
+
+                <div class="h-64 bg-[#f3eff5] flex items-center
+                            justify-center p-3">
+
+                    <img src="images/evening.jpg"
+                         alt="Special evening event"
+                         loading="lazy"
+                         class="w-full h-full object-contain">
+                </div>
+
+                <div class="p-7">
+
+                    <span class="inline-block bg-indigo-50
+                                 text-indigo-700 text-xs
+                                 font-bold uppercase tracking-wider
+                                 px-3 py-1.5 rounded-full">
+                        Special Event
+                    </span>
+
+                    <h3 class="text-[#43205f] text-2xl
+                               font-bold mt-4 mb-2">
+                        An Unforgettable Evening
+                    </h3>
+
+                    <p class="text-gray-400 text-sm mb-4">
+                        Special Event | Mumbai
+                    </p>
+
+                    <p class="text-gray-600 text-[15px] leading-7">
+                        An evening filled with laughter, entertainment
+                        and happiness. Every little detail was planned
+                        carefully to give guests a memorable experience.
+                    </p>
+
+                </div>
+            </article>
+
+
+        </div>
+
+    </main>
+
+
+    <!-- CALL TO ACTION -->
+    <section class="bg-gradient-to-r from-[#43205f]
+                    to-[#70438b] text-white text-center
+                    px-5 py-20">
+
+        <div class="max-w-3xl mx-auto">
+
+            <p class="text-orange-200 uppercase
+                      tracking-[3px] text-sm font-bold mb-4">
+                Your Celebration Awaits
+            </p>
+
+            <h2 class="text-3xl md:text-4xl
+                       font-bold mb-5">
+                Let's Create Your Story Next!
+            </h2>
+
+            <p class="text-purple-100 leading-8 mb-8">
+                Have an upcoming celebration?
+                Let us turn your special moments into
+                unforgettable memories.
+            </p>
+
+            <a href="quote.html"
+               class="inline-block bg-white text-[#43205f]
+                      font-bold px-9 py-4 rounded-full
+                      hover:bg-orange-100 transition duration-300">
+                Plan Your Event →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <h2>Utsav Events</h2>
+
+            <p>
+                Address: Pune, Maharashtra |
+                Phone: +91 98765 43210 |
+                Timings: 10 AM - 7 PM
+            </p>
+
+            <p>
+                © <span class="current-year"></span>
+                Utsav Events. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
